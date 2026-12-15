@@ -1,6 +1,6 @@
 {
   "version": "4.16.6",
-  "time": 0.184,
+  "time": 0.362,
   "errors": [],
   "tasks": [
     {
@@ -82,7 +82,7 @@
           "rows": 1887
         }
       },
-      "time": 0.026,
+      "time": 0.05,
       "scope": [
         "hash-count-error",
         "byte-count-error",
@@ -189,7 +189,7 @@
           "rows": 1954
         }
       },
-      "time": 0.037,
+      "time": 0.059,
       "scope": [
         "hash-count-error",
         "byte-count-error",
@@ -296,7 +296,7 @@
           "rows": 1959
         }
       },
-      "time": 0.026,
+      "time": 0.051,
       "scope": [
         "hash-count-error",
         "byte-count-error",
@@ -397,13 +397,13 @@
         "scheme": "file",
         "title": "Matrículas por especificidade - 2026",
         "stats": {
-          "hash": "ff84c498702baa91778f69d4aeb724c8",
-          "bytes": 643923,
+          "hash": "7f95a1984f1486c0a299982e13f77ecb",
+          "bytes": 729574,
           "fields": 9,
-          "rows": 6872
+          "rows": 7766
         }
       },
-      "time": 0.076,
+      "time": 0.163,
       "scope": [
         "hash-count-error",
         "byte-count-error",
